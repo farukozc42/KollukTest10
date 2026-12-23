@@ -1,0 +1,18 @@
+KOLLUK TEST - TELEFONDAN APK OLUSTURMA
+
+Bu paket GitHub Actions ile bulutta APK derlemek icin hazirlandi. Bilgisayar gerekmez; Android telefon ve internet yeterlidir.
+
+1) ZIP dosyasini telefona indirip ZArchiver veya telefonun Dosyalar uygulamasi ile cikartin.
+2) GitHub hesabiniz yoksa https://github.com adresinden hesap olusturun veya giris yapin.
+3) Tarayicida https://github.com/new adresini acin. Repository name: KollukTest yazin. Public veya Private secip Create repository'ye basin.
+4) Yeni deponun ana sayfasinda Add file > Upload files secin.
+5) ZIP'ten cikardiginiz KollukTest klasorunun ICINDEKILERIN TAMAMINI secip yukleyin. Klasorun kendisini bir kat daha ic ice yuklemeyin. .github klasorunun ve icindeki workflows/android-apk.yml dosyasinin da yuklendiginden emin olun. Android dosya secicide gizli klasorler gorunmuyorsa ZArchiver ile .github klasorunu da secin; gorunmuyorsa GitHub web arayuzunde Add file > Create new file ile .github/workflows/android-apk.yml dosyasini olusturup ZIP'teki ayni isimli dosyanin icerigini yapistirin.
+6) Sayfanin altinda Commit changes'e basin.
+7) Depoda Actions sekmesine girin. Android APK Build is akisini secin. Calismasi baslamis olmalidir; baslamadiysa Run workflow > Run workflow secin.
+8) Islem bitince yesil tikli calisma kaydina basin. Sayfanin altindaki Artifacts bolumunden KollukTest-APK dosyasini indirin.
+9) Indirdiginiz artifact ZIP'ini telefonda cikartin. Icindeki app-debug.apk dosyasina dokunup yukleyin. Android izin isterse bu dosya yoneticisine bilinmeyen uygulama yukleme izni verin.
+
+NOTLAR:
+- Bu bulut derleme yontemidir; GitHub hesabi ve internet gerekir.
+- GitHub Actions derleme hatasi verirse Actions kaydindaki hata metnini veya ekran goruntusunu gonderin.
+- Debug APK test/kişisel kurulum icindir; Play Store icin imzali release APK ayri hazirlanmalidir.
